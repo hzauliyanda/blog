@@ -1,7 +1,7 @@
 ---
 author: 老达子
-pubDatetime: 2026-11-29T23:47:28.826Z
-title: 前言
+pubDatetime: 2026-11-29T23:47:55.845Z
+title: 秦制为何延续两千年？伦敦政经学院邓钢教授给的答案，和多数人想的不一样
 slug: qinzhi-liangqian-nian-denggang
 featured: false
 draft: false
