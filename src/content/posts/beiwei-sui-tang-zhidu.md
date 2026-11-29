@@ -1,7 +1,7 @@
 ---
 author: 老达子
-pubDatetime: 2026-11-29T23:47:33.983Z
-title: 前言
+pubDatetime: 2026-11-29T23:47:59.862Z
+title: 隋唐的制度骨架，最粗的一根来自北魏——孝文帝一朝留下的五样东西
 slug: beiwei-sui-tang-zhidu
 featured: false
 draft: false
