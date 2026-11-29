@@ -1,7 +1,7 @@
 ---
 author: 老达子
-pubDatetime: 2026-11-29T23:47:37.835Z
-title: 前言
+pubDatetime: 2026-11-29T23:48:03.697Z
+title: 蒙古兵杀进四川的年月，彭州地下埋了351件金银器，主人至今没人认领
 slug: pengzhou-351-jinyinqi
 featured: false
 draft: false
