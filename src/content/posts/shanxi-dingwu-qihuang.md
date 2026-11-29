@@ -1,7 +1,7 @@
 ---
 author: 老达子
-pubDatetime: 2026-11-29T23:47:41.780Z
-title: 前言
+pubDatetime: 2026-11-29T23:48:07.724Z
+title: 100多年前，一场惨绝人寰的灾难降临山西，临汾运城等地十室九空
 slug: shanxi-dingwu-qihuang
 featured: false
 draft: false
