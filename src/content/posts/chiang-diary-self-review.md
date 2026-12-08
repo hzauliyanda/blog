@@ -1,7 +1,7 @@
 ---
 author: 老达子
-pubDatetime: 2026-12-08T23:49:43.133Z
-title: 前言
+pubDatetime: 2026-12-08T23:50:05.333Z
+title: 蒋介石怎么检讨丢掉大陆？日记里骂自己轻浮躁急，也骂马歇尔、桂系和宋子文
 slug: chiang-diary-self-review
 featured: false
 draft: false
