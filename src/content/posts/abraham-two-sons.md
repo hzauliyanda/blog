@@ -1,7 +1,7 @@
 ---
 author: 老达子
-pubDatetime: 2026-12-08T23:49:46.993Z
-title: 前言
+pubDatetime: 2026-12-08T23:50:09.304Z
+title: 亚伯拉罕的两个儿子：《创世记》里他们一起埋了父亲，后来才被说成数千年的对头
 slug: abraham-two-sons
 featured: false
 draft: false
