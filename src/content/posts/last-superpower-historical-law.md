@@ -1,7 +1,7 @@
 ---
 author: 老达子
-pubDatetime: 2026-12-08T23:49:39.255Z
-title: 前言
+pubDatetime: 2026-12-08T23:50:01.387Z
+title: 都说根据历史规律中国会成为最后一个超级大国？两篇热文的论据，哪些是事实，哪些是推演
 slug: last-superpower-historical-law
 featured: false
 draft: false
