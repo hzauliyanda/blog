@@ -1,7 +1,7 @@
 ---
 author: 老达子
-pubDatetime: 2026-12-12T01:42:09.846Z
-title: 前言
+pubDatetime: 2026-12-12T01:42:18.485Z
+title: 连政敌都不说他贪钱，庇隆却把阿根廷攒下的家底花光了
 slug: peron-argentina-fortune-gone
 featured: false
 draft: false
